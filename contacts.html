@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+   <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<link rel="stylesheet" href="index.html">
+<link rel="stylesheet" href="style.css">
+<!-- Import Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <hearder id="tete">
+    <div class="logo">
+    <img src="img/image1.png" alt="logo">
+    </div>
+
+
+<!-- bouton menu pour mobile -->
+  <button class="menu-toggle"><i class="fa fa-bars"></i></button>
+
+    <nav class="nav">     
+            <a href="index.html">Accueil</a>
+            <a href="produits.html">Produits</a>
+            <a href="index.html#apropos">À propos</a>
+            <a href="services.html">Services</a>
+            <a href="contacts.html">Contact</a>           
+    </nav>
+    <form action="" method="get">
+        <input id="recherche" type="text" placeholder="Rechercher un produit...." name="search">
+        <button type="submit"><i class="fa fa-search"></i></button>
+    </form>
+    <div class="love">
+        <a  href="#"><i id="heart" class="fa fa-heart"></i></a>        
+        <a  href="#"><i class="fa fa-shopping-cart"></i></a>
+        <!-- <img src="img/WhatsApp Image 2025-09-06 à 23.44.56_f395f852.jpg"  alt="profil"> -->
+    </div>   
+ </hearder>
+ <div class="corps">
+  <h1>🛍️ Notre Boutique à Klemat, N'Djamena</h1>
+  <h2>Contactez-nous</h2>
+    <p>Veuillez remplir le formulaire afin qu'ont puissent vous contactez.</p>
+ <main id="corps-contact">
+    <section id="contact">  
+    <div class="contact-wrap" style="margin-top:12px;">
+<form action="contact-continer">
+    <label for="name"></label>
+    <input type="text" id="name" name="name" placeholder="Votre nom complet svp" required>
+    <label for="email"></label>
+    <input type="email" id="email" name="email" placeholder="Votre email" required>
+    <label for="message"></label>
+    <textarea id="message" name="message" placeholder="Le message que vous souhaitez" required></textarea>
+    <button type="submit">Envoyer</button>
+</form>
+</div> 
+</section>
+
+ <section id="localisation">
+
+  <div id="map"></div>
+  </section>
+</main>
+</div>
+<footer>
+  <div class="footer1">
+  <div class="liens">
+    <h3>Liens</h3>    
+            <a href="index.html">Accueil</a>
+            <a href="produits.html">Produits</a>
+            <a href="services.html">Services</a>
+            <a href="contacts.html">Contact</a>           
+</div>
+<div class="produits">
+  <h3>Nos Produits</h3>
+    <a href="produits.html#product-container1">Parfums</a>
+  <a href="produits.html#product-container2">Montres</a>
+   <a href="produits.html#product-container3">Bracelets</a>
+    <a href="produits.html#product-container4">Bagues</a>
+</div>
+<div class="contact">
+  <h3>Contact</h3>
+  <div class="contact1">
+  <p>Tel: +235 66622632</p>
+  <p>info@helewa.com</p>
+  <p>Klemat, N'Djamena Tchad</p>
+</div>
+</div>
+
+</div>
+   <section class="footer2">
+        <p>&copy; 2024 Helewa Mardai Sarl. Tous droits réservés.</p>
+    
+    
+    
+    <div class="lien">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    
+    </section>
+</footer>
+<script>
+
+// Activer menu mobile
+const menuToggle = document.querySelector(".menu-toggle");
+const nav = document.querySelector(".nav");
+
+menuToggle.addEventListener("click", () => {
+  nav.classList.toggle("active");
+});</script>
+  <!-- Import Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+</body>
+<script src="app.js"></script>
+</html>

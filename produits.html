@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helewa - Produits</title>
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="tete" class="page-produits">
+    <div class="logo">
+      <img src="img/image1.png" alt="Logo Helewa">
+    </div>
+    
+<!-- bouton menu pour mobile -->
+  <button class="menu-toggle"><i class="fa fa-bars"></i></button>
+    <nav class="nav">     
+      <a href="index.html">Accueil</a>
+      <a href="produits.html">Produits</a>
+      <a href="services.html">Services</a>
+      <a href="contacts.html">Contact</a>           
+    </nav>
+    
+    <form action="" method="get">
+      <input type="number" id="minPrice" placeholder="Prix min">
+      <input type="number" id="maxPrice" placeholder="Prix max">
+      <input id="search" type="text" placeholder="Rechercher un produit...." name="search">
+      <button type="submit"><i class="fa fa-search"></i></button>
+    </form>
+    
+    <div class="love">
+      <a href="#"><i id="heart" class="fa fa-heart"></i></a>
+      <a href="#" id="cart-icon" class="cart-icon">
+        <i class="fa fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+      </a>        
+    
+    
+<!-- Panier -->
+<div id="cart" class="cart">
+  <div class="cart-header">
+    <h2>🛒 Votre Panier</h2>
+    <button id="close-cart" class="close-btn">❌</button>
+  </div>
+  <ul id="cart-items"></ul>
+  <p>Total: <span id="total">0</span> €</p>
+  <button onclick="commander()">Commander</button>
+</div>
+    
+    </div>   
+  </header>
+
+  <!-- SECTION PRODUITS -->
+  <main id="produits-partie2">
+    
+    <section class="Produit1">
+      <h1>🛍️ Nos Produits</h1>
+      <p>Découvrez notre sélection d’articles élégants et authentiques :</p>
+    </section>
+
+    <section class="Produits">
+      <div><i class="fa-solid fa-spray-can-sparkles"></i> Parfums</div>
+      <p>Un parfum irrésistible qui capte l’attention dès la première note. Offrez-vous une touche de luxe qui dure toute la journée.</p>
+    </section>
+    <div id="product-container1"></div>
+
+    <section class="Produits">
+      <div><i class="fa-solid fa-clock"></i> Montres</div>
+      <p>Alliez élégance et performance avec une montre conçue pour sublimer chaque instant. L’accessoire incontournable pour affirmer votre style.</p>
+    </section>
+    <div id="product-container2"></div>
+
+    <section class="Produits">
+      <div><i class="fa-solid fa-gem"></i> Bracelets</div>
+      <p>Un bracelet tendance qui rehausse toutes vos tenues. L’équilibre idéal entre modernité et élégance.</p>
+    </section>
+    <div id="product-container3"></div>
+
+    <section class="Produits">
+      <div><i class="fa-solid fa-ring"></i> Bagues</div>
+      <p>Brillez avec une bague au design raffiné et intemporel. Le détail qui fait toute la différence dans votre allure.</p>
+    </section>
+    <div id="product-container4"></div>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer1">
+      <div class="liens">
+        <h3>Liens</h3>    
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Produits</a>
+        <a href="services.html">Services</a>
+        <a href="contacts.html">Contact</a>           
+      </div>
+      <div class="produits">
+        <h3>Nos Produits</h3>
+        <a href="#product-container1">Parfums</a>
+        <a href="#product-container2">Montres</a>
+        <a href="#product-container3">Bracelets</a>
+        <a href="#product-container4">Bagues</a>
+      </div>
+      <div class="contact">
+        <h3>Contact</h3>
+        <div class="contact1">
+          <p>Tel: +235 66622632</p>
+          <p>info@helewa.com</p>
+          <p>Klemat, N'Djamena Tchad</p>
+        </div>
+      </div>
+    </div>
+    
+    <section class="footer2">
+      <p>&copy; 2024 Helewa Mardai Sarl. Tous droits réservés.</p>
+      <div class="lien">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </section>
+  </footer>
+
+  <!-- Script -->
+   <script>    
+const heart = document.getElementById('heart');
+
+heart.addEventListener('click', (e) => {
+  e.preventDefault();
+  heart.classList.toggle('active'); 
+});
+
+// Activer menu mobile
+const menuToggle = document.querySelector(".menu-toggle");
+const nav = document.querySelector(".nav");
+
+menuToggle.addEventListener("click", () => {
+  nav.classList.toggle("active");
+});
+</script>
+  <script type="module" src="index.js"></script>
+</body>
+</html>

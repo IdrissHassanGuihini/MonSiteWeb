@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Asset&family=Bungee+Shade&family=Righteous&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helewa_Mardai_Sarl</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@700;900&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+ <hearder id="tete">
+    <div class="logo">
+    <!-- <img src="img/image1.png" alt="logo"> -->
+    </div>
+
+<!-- bouton menu pour mobile -->
+  <button class="menu-toggle"><i class="fa fa-bars"></i></button>
+
+    <nav class="nav">     
+            <a href="index.html">Accueil</a>
+            <a href="produits.html">Produits</a>
+            <a href="#apropos">À propos</a>
+            <a href="services.html">Services</a>
+            <a href="contacts.html">Contact</a>           
+    </nav>
+    <form action="" method="get">
+        <input id="recherche" type="text" placeholder="Rechercher un produit...." name="search">
+        <button type="submit"><i class="fa fa-search"></i></button>
+    </form>
+
+    <div class="love">
+        <a  href="#"><i id="heart" class="fa fa-heart"></i></a>        
+        <a  href="#"><i class="fa fa-shopping-cart"></i></a>
+    </div>   
+ </hearder>
+
+ <main>
+<div class="image_contenir">
+    <img src="img/image.png" alt="image">
+    <div class="text">
+        <h1>Helewa</h1>
+        <p>Votre partenaire de confiance pour des solutions innovantes et durables.</p>
+        <button class="btn" > <i class="fa-solid fa-shop"></i> <a href="produits.html">Voir nos produits</a></button>
+        <button class="btn secondary"><a href="services.html">En savoir plus</a></button>
+
+    </div>
+</div>
+  </main>
+
+<div class="categories">
+  <div class="category-block" data-images="data/image1.png,data/image2.png,data/télécharger (3).jpeg,data/télécharger (4).jpeg,data/télécharger (5).jpeg">
+    <img src="parfum1.jpg" alt="Parfums">
+    <h3>Parfums</h3>
+    <p>Découvrez nos parfums uniques.</p>
+  </div>
+  <div class="category-block" data-images="montre/télécharger1.jpeg,montre/télécharger2.jpeg,montre/télécharger3.jpeg,montre/télécharger4.jpeg,montre/télécharger5.jpeg">
+    <img src="montre1.jpg" alt="Montres">
+    <h3>Montres</h3>
+    <p>Élégance et précision au poignet.</p>
+  </div>
+  <div class="category-block" data-images="bracelet/télécharger13.jpeg,bracelet/télécharger14.jpeg,bracelet/télécharger15.jpeg,bracelet/télécharger16.png,bracelet/télécharger17.jpeg">
+    <img src="bracelet1.jpg" alt="Bracelets">
+    <h3>Bracelets</h3>
+    <p>Styles uniques et raffinés.</p>
+  </div>
+  <div class="category-block" data-images="bague/images33.jpeg,bague/images34.jpeg,bague/télécharger25.jpeg,bague/télécharger26.jpeg,bague/télécharger27.jpeg">
+    <img src="bague1.jpg" alt="Bagues">
+    <h3>Bagues</h3>
+    <p>Pour toutes les occasions.</p>
+  </div>
+</div>
+
+
+
+    <div id="apropos">
+    <h2>À propos de nous</h2>
+    <p>Helewa Mardai Sarl est une entreprise dédiée à fournir des solutions de haute qualité à nos clients. Avec des années d'expérience dans le secteur, nous nous engageons à l'excellence et à la satisfaction de nos clients.</p>
+    <p>Notre mission est de créer de la valeur pour nos clients grâce à des produits innovants et un service exceptionnel. Nous croyons en l'importance de la durabilité et de la responsabilité sociale dans toutes nos opérations.</p>
+    </div>
+
+<footer>
+  <div class="footer1">
+  <div class="liens">
+    <h3>Liens</h3>    
+            <a href="index.html">Accueil</a>
+            <a href="produits.html">Produits</a>
+            <a href="services.html">Services</a>
+            <a href="contacts.html">Contact</a>           
+</div>
+<div class="produits">
+  <h3>Nos Produits</h3>
+  <a href="produits.html#product-container1">Parfums</a>
+  <a href="produits.html#product-container2">Montres</a>
+   <a href="produits.html#product-container3">Bracelets</a>
+    <a href="produits.html#product-container4">Bagues</a>
+</div>
+<div class="contact">
+  <h3>Contact</h3>
+  <div class="contact1">
+  <p>Tel: +235 66622632</p>
+  <p>info@helewa.com</p>
+  <p>Klemat, N'Djamena Tchad</p>
+</div>
+</div>
+
+</div>
+   <section class="footer2">
+        <p>&copy; 2024 Helewa Mardai Sarl. Tous droits réservés.</p>
+    
+    
+    
+    <div class="lien">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    
+    </section>
+</footer>
+
+
+<script>
+
+const blocks = document.querySelectorAll('.category-block');
+
+blocks.forEach(block => {
+  const imgElement = block.querySelector('img');
+  const images = block.dataset.images.split(',');
+  let index = 0;
+imgElement.src = images[0]; // affiche immédiatement la première image
+
+  setInterval(() => {
+    index = (index + 1) % images.length;  // boucle sur les images
+    imgElement.src = images[index];
+  }, 3000);  // change toutes les 3 secondes
+});
+
+const heart = document.getElementById('heart');
+
+heart.addEventListener('click', (e) => {
+  e.preventDefault();
+  heart.classList.toggle('active'); 
+});
+
+// Activer menu mobile
+const menuToggle = document.querySelector(".menu-toggle");
+const nav = document.querySelector(".nav");
+
+menuToggle.addEventListener("click", () => {
+  nav.classList.toggle("active");
+});
+
+
+</script>
+<script type="module" src="index.js"></script>
+</body>
+</html> 
